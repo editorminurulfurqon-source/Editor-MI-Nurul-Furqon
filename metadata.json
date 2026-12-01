@@ -1,0 +1,6 @@
+{
+  "name": "MI Nurul Furqon — Madrasah Mutu, Madrasah Dunia",
+  "description": "Portal resmi Madrasah Ibtidaiyah Swasta (MIS) Nurul Furqon, Jatisampurna, Kota Bekasi. Menghadirkan Kurikulum Berbasis Cinta (KBC), profil madrasah, program unggulan, berita, galeri, dan pendaftaran PPDB online.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
